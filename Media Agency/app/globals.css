@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-ink text-paper antialiased;
+}
+
+::selection {
+  @apply bg-ember/30 text-paper;
+}
+
+.focus-ring {
+  @apply outline-none ring-2 ring-ember/45 ring-offset-2 ring-offset-ink;
+}
